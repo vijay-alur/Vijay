@@ -70,7 +70,7 @@ axes[0].set_ylabel("value")
 axes[1].bar(agg["category"], agg["max_value"])
 axes[1].set_title("Max Value by Category")
 axes[1].set_xlabel("category")
-axes[1].set_ylabel("mean_value")
+axes[1].set_ylabel("max_value")
 
 plt.savefig("plots.png")
 plt.show()
